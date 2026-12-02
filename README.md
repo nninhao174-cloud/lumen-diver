@@ -1,8 +1,8 @@
 # Lumen Diver
 
-[![make.fun](https://make.fun/badge/nninhao174-cloud/lumen-diver)](https://make.fun/bounty/best-arcade-game-20261201-2000)
-[![entry](https://make.fun/badge/nninhao174-cloud/lumen-diver/entry)](https://make.fun/bounty/best-arcade-game-20261201-2000)
-[![score](https://make.fun/badge/nninhao174-cloud/lumen-diver/score)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![make.fun](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/nninhao174-cloud/lumen-diver/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/nninhao174-cloud/lumen-diver/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
 
 A neon reef arcade game for make.fun's **Make the best arcade game** bounty
 ($100, 50 places). Dive, grab the glowing pearls, and don't touch the ink
